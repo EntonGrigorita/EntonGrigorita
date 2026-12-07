@@ -1,16 +1,19 @@
-## Hi there 👋
+## Anton Grigorita
 
-<!--
-**EntonGrigorita/EntonGrigorita** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-stack & systems developer. TypeScript, Next.js, C++, Kotlin.
 
-Here are some ideas to get you started:
+I like building practical tools — web apps, developer tooling, low-level systems work.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Currently on
+🔭 A visual workflow editor (React Flow) that compiles to automations
+   executed on Android via the Accessibility API
+
+### Up next
+- A small browser built using chromium
+- Git Wrapped, creates a Github year summary like Spotify Wrapped.
+
+🪐 Outside of code, I'm into astrophysics and anything space-related — happy to talk about it anytime
+
+🌍 Based in Italy
+
+📫 [LinkedIn](https://it.linkedin.com/in/anton-grigorita-4a68b2235/it)
