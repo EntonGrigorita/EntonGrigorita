@@ -5,8 +5,9 @@ Full-stack & systems developer. TypeScript, Next.js, C++, Kotlin.
 I like building practical tools — web apps, developer tooling, low-level systems work.
 
 ### Currently on
-🔭 A visual workflow editor (React Flow) that compiles to automations
-   executed on Android via the Accessibility API
+🔭 An AI-powered explorer for astrophysics papers — extracts structured
+  data (subfield, instruments, key findings...) from arXiv papers and
+  visualizes how they connect (React Flow)
 
 ### Up next
 - A small browser built using chromium
