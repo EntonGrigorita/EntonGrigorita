@@ -16,4 +16,4 @@ I like building practical tools — web apps, developer tooling, low-level syste
 
 🌍 Based in Italy
 
-📫 [LinkedIn](https://it.linkedin.com/in/anton-grigorita-4a68b2235/it)
+📫 [LinkedIn](https://www.linkedin.com/in/anton-grigorita/)
