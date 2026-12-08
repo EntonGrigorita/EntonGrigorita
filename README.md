@@ -1,6 +1,6 @@
 ## Anton Grigorita
 
-Full-stack & systems developer. TypeScript, Next.js, C++, Kotlin.
+Full-stack & systems developer. TypeScript, Next.js, C++, Python and Kotlin.
 
 I like building practical tools — web apps, developer tooling, low-level systems work.
 
