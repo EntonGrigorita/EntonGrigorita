@@ -5,11 +5,13 @@ Full-stack & systems developer. TypeScript, Next.js, C++, Kotlin.
 I like building practical tools — web apps, developer tooling, low-level systems work.
 
 ### Currently on
+
 🔭 An AI-powered explorer for astrophysics papers — extracts structured
-  data (subfield, instruments, key findings...) from arXiv papers and
-  visualizes how they connect (React Flow)
+data (subfield, instruments, key findings...) from arXiv or self uploaded papers and
+visualizes how they connect (React Flow),
 
 ### Up next
+
 - A small browser built using chromium
 - Git Wrapped, creates a Github year summary like Spotify Wrapped.
 
